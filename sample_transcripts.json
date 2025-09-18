@@ -1,0 +1,18 @@
+[
+  {
+    "candidate": "Candidate_A",
+    "transcript": [
+      {
+        "question_id": 1,
+        "question_title": "Cumulative sum",
+        "answer": "B2 = B1 + A2",
+        "eval": {
+          "verdict": "Correct",
+          "scores": {"correctness":50,"approach":18,"functions":12,"communication":10},
+          "total":90,
+          "feedback": "Correct; note B1 must be 0. Copy down to fill series."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+langchain
+langchain-google-genai
+python-dotenv
+pandas
+requests
+streamlit
+fpdf

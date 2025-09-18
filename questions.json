@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "level": "basic",
+    "title": "Cumulative Sum",
+    "text": "Given numbers in column A (A2:A6), write a formula in B2 to compute the cumulative sum. Assume B1 = 0.",
+    "sample_values": { "A2:A6": [10, 5, 8, 7, 0] }
+  },
+  {
+    "id": 2,
+    "level": "basic",
+    "title": "Average Sales",
+    "text": "Given sales data in column B (B2:B10), write a formula to calculate the average.",
+    "sample_values": { "B2:B6": [200, 300, 250, 150, 400] }
+  },
+  {
+    "id": 3,
+    "level": "basic",
+    "title": "Percentage Calculation",
+    "text": "If total marks are in cell B2 and obtained marks are in C2, write a formula to calculate percentage in D2.",
+    "sample_values": { "B2": 100, "C2": 85 }
+  },
+  {
+    "id": 4,
+    "level": "basic",
+    "title": "Absolute Reference",
+    "text": "Explain how $A$1 differs from A1 in Excel formulas.",
+    "sample_values": {}
+  },
+  {
+    "id": 5,
+    "level": "basic",
+    "title": "Minimum Value",
+    "text": "Given numbers in column C (C2:C8), write a formula to return the minimum value.",
+    "sample_values": { "C2:C6": [45, 12, 78, 34, 56] }
+  },
+  {
+    "id": 6,
+    "level": "basic",
+    "title": "Concatenate Names",
+    "text": "Given first names in column A and last names in column B, write a formula in column C to join them with a space.",
+    "sample_values": { "A2:A4": ["John", "Sara", "Raj"], "B2:B4": ["Doe", "Khan", "Sharma"] }
+  },
+  {
+    "id": 7,
+    "level": "basic",
+    "title": "Today’s Date",
+    "text": "Write an Excel formula to return today’s date.",
+    "sample_values": {}
+  },
+  {
+    "id": 8,
+    "level": "intermediate",
+    "title": "Conditional Sum",
+    "text": "Given sales in column B and regions in column A, write a formula to sum sales only for 'East' region.",
+    "sample_values": { "A2:A6": ["East", "West", "East", "North", "East"], "B2:B6": [100,200,150,80,120] }
+  },
+  {
+    "id": 9,
+    "level": "intermediate",
+    "title": "Count If Condition",
+    "text": "Count how many scores in C2:C10 are greater than 50.",
+    "sample_values": { "C2:C6": [30, 75, 60, 45, 90] }
+  },
+  {
+    "id": 10,
+    "level": "intermediate",
+    "title": "VLOOKUP Usage",
+    "text": "Given IDs in column A and Names in column B, write a VLOOKUP formula to return the Name for ID=103.",
+    "sample_values": { "A2:A4": [101, 102, 103], "B2:B4": ["Alice", "Bob", "Charlie"] }
+  },
+  {
+    "id": 11,
+    "level": "intermediate",
+    "title": "HLOOKUP Usage",
+    "text": "Given quarterly sales data in row 2 for products A, B, C, write a formula to return sales for product B.",
+    "sample_values": { "Row2": [ "ProdA=120", "ProdB=200", "ProdC=150" ] }
+  },
+  {
+    "id": 12,
+    "level": "intermediate",
+    "title": "Text Functions",
+    "text": "Extract the first 3 letters of each name in column A using a formula.",
+    "sample_values": { "A2:A4": ["Excel", "Formula", "Data"] }
+  },
+  {
+    "id": 13,
+    "level": "intermediate",
+    "title": "IF Condition",
+    "text": "If marks are in column B, write a formula to return 'Pass' if >=40, else 'Fail'.",
+    "sample_values": { "B2:B5": [35, 60, 40, 25] }
+  },
+  {
+    "id": 14,
+    "level": "intermediate",
+    "title": "Sorting by Formula",
+    "text": "Explain how to return the top 3 highest values from column C using a formula.",
+    "sample_values": { "C2:C7": [45, 90, 60, 75, 30, 100] }
+  },
+  {
+    "id": 15,
+    "level": "advanced",
+    "title": "INDEX-MATCH",
+    "text": "Use INDEX and MATCH to return the salary of 'Alice' from a table with Names (col A) and Salaries (col B).",
+    "sample_values": { "A2:A4": ["Alice","Bob","Chris"], "B2:B4": [50000,60000,55000] }
+  },
+  {
+    "id": 16,
+    "level": "advanced",
+    "title": "Nested IF",
+    "text": "Write a nested IF formula to grade marks: >=90 'A', >=75 'B', >=60 'C', else 'F'.",
+    "sample_values": { "B2:B5": [95, 80, 65, 50] }
+  },
+  {
+    "id": 17,
+    "level": "advanced",
+    "title": "XLOOKUP",
+    "text": "Write an XLOOKUP formula to return the department of EmployeeID=102.",
+    "sample_values": { "A2:A4": [101, 102, 103], "B2:B4": ["HR","Finance","IT"] }
+  },
+  {
+    "id": 18,
+    "level": "advanced",
+    "title": "Array Formula",
+    "text": "Write an array formula to multiply sales in column A with prices in column B and return total revenue.",
+    "sample_values": { "A2:A4": [5, 10, 8], "B2:B4": [100, 50, 80] }
+  },
+  {
+    "id": 19,
+    "level": "advanced",
+    "title": "Dynamic Range",
+    "text": "Explain how to use OFFSET or INDEX to create a dynamic named range for data in column A.",
+    "sample_values": { "A2:A6": [5, 15, 25, 35, 45] }
+  },
+  {
+    "id": 20,
+    "level": "advanced",
+    "title": "PivotTable Formula",
+    "text": "What formula-based alternative can you use to mimic a PivotTable summarizing sales by region?",
+    "sample_values": { "Region": ["East","West","East","North"], "Sales": [100,200,150,120] }
+  }
+]
